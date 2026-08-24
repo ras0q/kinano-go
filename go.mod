@@ -1,6 +1,6 @@
 module github.com/ras0q/kinano-go
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/patrickmn/go-cache v2.1.0+incompatible
@@ -17,7 +17,7 @@ require (
 	github.com/gorilla/websocket v1.5.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/spf13/pflag v1.0.5 // indirect
-	golang.org/x/net v0.12.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
 	google.golang.org/appengine v1.6.7 // indirect
 	google.golang.org/protobuf v1.31.0 // indirect
 )
